@@ -26,6 +26,27 @@
       text-align: center;
     }
 
+    .avatar-frame {
+      width: 176px;
+      height: 176px;
+      margin: 0 auto 30px;
+      padding: 5px;
+      overflow: hidden;
+      border: 1px solid rgb(255 255 255 / 65%);
+      border-radius: 50%;
+      background: linear-gradient(135deg, #d8b4fe, #67e8f9);
+      box-shadow: 0 16px 48px rgb(0 0 0 / 28%);
+    }
+
+    .avatar-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 3px solid #17152f;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
     h1 {
       margin: 0;
       font-size: clamp(44px, 10vw, 88px);
@@ -68,6 +89,9 @@
 </head>
 <body>
   <main>
+    <div class="avatar-frame">
+      <img src="assets/avatar.jpg" alt="Oleksii Loian">
+    </div>
     <h1>Oleksii Loian</h1>
     <p>AI Developer</p>
     <nav aria-label="Contact links">
