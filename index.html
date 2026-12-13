@@ -3,21 +3,201 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#17152f">
-  <title>Oleksii Loian — AI Developer</title>
+  <meta name="theme-color" content="#110f24">
+  <title>Oleksii Loian — Software Engineer (React, AI First)</title>
+  <meta name="description" content="Oleksii Loian — React software engineer at SIXT, Munich. Payments, internal tooling, performance and AI-first engineering.">
+  <meta property="og:title" content="Oleksii Loian — Software Engineer (React, AI First)">
+  <meta property="og:description" content="React engineer building payment infrastructure and internal tools at SIXT, Munich.">
+  <meta property="og:image" content="assets/avatar.jpg">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23d8b4fe'/><stop offset='1' stop-color='%2367e8f9'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='%23110f24'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='url(%23g)'>OL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <main>
-    <div class="avatar-frame">
-      <img src="assets/avatar.jpg" alt="Oleksii Loian">
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="hero">
+    <div class="avatar-frame enter">
+      <img src="assets/avatar.jpg" alt="Oleksii Loian" width="176" height="176">
     </div>
-    <h1>Oleksii Loian</h1>
-    <p>AI Developer</p>
-    <nav aria-label="Contact links">
-      <a href="https://linkedin.com/in/alex-front-end-ai" target="_blank" rel="noopener noreferrer">Linked In</a>
-      <a href="mailto:contact@loian.dev">contact@loian.dev</a>
+    <p class="eyebrow enter">Munich, Germany</p>
+    <h1 class="enter">Oleksii Loian</h1>
+    <p class="role enter">Software Engineer · React · AI First</p>
+    <p class="intro enter">
+      7+ years building product frontends. Today I work on payment
+      infrastructure and internal tooling at <strong>SIXT</strong>: checkouts that
+      convert, systems that stay PCI-compliant, and tools that make ops teams faster.
+    </p>
+    <nav class="links enter" aria-label="Contact links">
+      <a class="btn btn-primary" href="mailto:contact@loian.dev">contact@loian.dev</a>
+      <a class="btn" href="https://linkedin.com/in/alex-front-end-ai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </nav>
+  </header>
+
+  <main>
+    <section class="section" aria-labelledby="stack-title">
+      <h2 id="stack-title" class="reveal">Stack</h2>
+      <ul class="chips reveal">
+        <li>React 19</li><li>TypeScript</li><li>MUI</li><li>Stencil / Web Components</li>
+        <li>Micro-frontends</li><li>AG Grid</li><li>Payments (Apple Pay, PayPal, SEPA)</li>
+        <li>PCI-DSS</li><li>OAuth 2.0 / OIDC</li><li>AWS WAF</li><li>Instana</li>
+        <li>CI/CD</li><li>Claude Code</li><li>AI-assisted testing</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="reveal">Experience</h2>
+      <ol class="timeline">
+
+        <li class="job reveal">
+          <div class="job-head">
+            <h3>Software Developer (React), AI First <span class="at">· SIXT</span></h3>
+            <p class="meta">Jun 2022 — Present · Munich · Hybrid</p>
+          </div>
+          <div class="group">
+            <h4>Payment infrastructure &amp; revenue</h4>
+            <ul>
+              <li>Expanded payment channels (Apple Pay, PayPal, SEPA, IBAN) and tuned Safari/Autofill behaviour to cut checkout friction and lift conversion.</li>
+              <li>Architected a Stencil/iFrame payment system for strict PCI-DSS compliance; integrated 2FA and AWS WAF Bot Control against fraud and automated attacks.</li>
+              <li>Built an SDK-less PayPal integration and extracted the core payment component into a standalone package adopted by external products.</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h4>AI-first product tools (vibe-coded)</h4>
+            <ul>
+              <li>Design review app: shows design results and streamlines alignment between designers and Product Owners, cutting the time spent on back-and-forth communication.</li>
+              <li>Concept prototyping app: lets Product Owners design interfaces and test concepts themselves, then discuss them with the business before development, shortening delivery time.</li>
+              <li>Both apps ship with a built-in changelog and one-click Jira task creation, so every change agreed in a meeting is traceable and turns straight into a ticket.</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h4>Internal tooling</h4>
+            <ul>
+              <li>Global search, custom dashboards and configurable filters in the Claims App to reduce average handling time.</li>
+              <li>Google Places &amp; Uniserv address autocomplete with automated validation in Invoice Validation, sharply reducing faulty invoices.</li>
+              <li>Management tools for Supercharger costs and promotional vouchers.</li>
+            </ul>
+          </div>
+          <div class="group">
+            <h4>Architecture &amp; engineering</h4>
+            <ul>
+              <li>Unified Thymeleaf-based email template framework (Blueprint Meta).</li>
+              <li>Instana observability, React 19 / MUI upgrades, AI-assisted testing and automated CI/CD dependency scripts.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <h3>Software Developer (React) <span class="at">· SoftServe</span></h3>
+            <p class="meta">Sep 2020 — Jun 2022 · Dnipro</p>
+          </div>
+          <ul>
+            <li>Enterprise IAM administration dashboard (PingIdentity) covering OAuth 2.0, OIDC and Passkeys/FIDO2 policy management.</li>
+            <li>Dynamic data-rendering pipelines with DOM virtualization for massive tables and faster dashboard loads.</li>
+            <li>Migrated lazy loading from scroll events to Intersection Observer, cutting repaint/reflow work.</li>
+            <li>Dynamic tables with complex filtering, inline editing and real-time streaming for security operators.</li>
+          </ul>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <h3>Software Developer (React) <span class="at">· Caspio</span></h3>
+            <p class="meta">Aug 2019 — Sep 2020 · Dnipro</p>
+          </div>
+          <ul>
+            <li>Drove the move to Platform 3.0 on React and Stencil Web Components, a cross-framework micro-frontend ecosystem.</li>
+            <li>Template positioning engines for complex, cross-browser layouts.</li>
+            <li>AG Grid with virtualization and custom cell renderers for large real-time datasets.</li>
+            <li>Dual-layer PDF generation automating invoices and reports.</li>
+          </ul>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <h3>Software Developer, JS/React <span class="at">· Upwork</span></h3>
+            <p class="meta">Sep 2018 — Aug 2019 · Remote</p>
+          </div>
+          <ul>
+            <li>Pipedrive-integrated dashboards and PDF engines generating legal contracts from CRM data, with digital signing.</li>
+            <li>UI, real-time chat and financial dashboards for an online tutoring platform.</li>
+            <li>Modernised legacy Electron healthcare apps, replacing deprecated libraries to shrink bundles.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="lang-title">
+      <h2 id="lang-title" class="reveal">Languages</h2>
+      <ul class="chips reveal">
+        <li>English</li><li>Ukrainian</li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="cert-title">
+      <h2 id="cert-title" class="reveal">Certification</h2>
+      <div class="cert reveal">
+        <div>
+          <h3>Scrum Master Certified (SMC)</h3>
+          <p class="meta">Scrum.org · Aug 2020 · ID 565236</p>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <a href="mailto:contact@loian.dev">contact@loian.dev</a>
+    <span>© <span id="year">2026</span> Oleksii Loian</span>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Scroll reveal: fire once per element, never re-animate on scroll-back.
+    const io = 'IntersectionObserver' in window && new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { e.target.dataset.visible = ''; io.unobserve(e.target); }
+      }
+    }, { rootMargin: '0px 0px -80px 0px' });
+    document.querySelectorAll('.reveal').forEach((el) => io ? io.observe(el) : (el.dataset.visible = ''));
+
+    // Pointer effects: only for a real mouse and when motion is allowed.
+    const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (fine && !calm) {
+      // Soft glow that trails the cursor (transform only, eased with lerp).
+      const glow = document.querySelector('.cursor-glow');
+      let tx = innerWidth / 2, ty = innerHeight / 3, x = tx, y = ty, running = false;
+      const tick = () => {
+        x += (tx - x) * 0.12; y += (ty - y) * 0.12;
+        glow.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+        running = Math.abs(tx - x) > 0.5 || Math.abs(ty - y) > 0.5;
+        if (running) requestAnimationFrame(tick);
+      };
+      addEventListener('pointermove', (e) => {
+        tx = e.clientX; ty = e.clientY;
+        glow.classList.add('on');
+        if (!running) { running = true; requestAnimationFrame(tick); }
+      }, { passive: true });
+      document.addEventListener('pointerleave', () => glow.classList.remove('on'));
+
+      // Light sheen on cards and buttons, positioned on the element itself.
+      document.querySelectorAll('.job, .cert, .btn, .avatar-frame').forEach((el) => {
+        el.addEventListener('pointermove', (e) => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty('--mx', `${e.clientX - r.left}px`);
+          el.style.setProperty('--my', `${e.clientY - r.top}px`);
+        }, { passive: true });
+      });
+    }
+  </script>
 </body>
 </html>
